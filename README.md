@@ -1,4 +1,4 @@
-# Lab-7-Transactions-verrouillage-et-securite
+<img width="1392" height="277" alt="image" src="https://github.com/user-attachments/assets/a24acbba-f085-4a2e-a245-0aedfa905a68" /># Lab-7-Transactions-verrouillage-et-securite
 1- introduction 
 2-Rappel des fondamentaux : Les Transactions:
 <img width="1786" height="726" alt="image" src="https://github.com/user-attachments/assets/b4b202a1-54dc-4b11-bd2e-e42af66cd897" />
@@ -19,7 +19,12 @@ COMMIT;
 <img width="1797" height="587" alt="image" src="https://github.com/user-attachments/assets/448fc63c-bba3-4dd3-9b86-379b3945d620" />
 7--<img width="1740" height="664" alt="image" src="https://github.com/user-attachments/assets/83d8725a-7c31-4dc2-b490-159c058438c2" />
 <img width="1752" height="450" alt="image" src="https://github.com/user-attachments/assets/f18db154-4dc5-46a6-9dc2-76e1a605b68f" />
-8-
+8-9- <img width="1402" height="332" alt="image" src="https://github.com/user-attachments/assets/2844e686-28fb-4b77-ad75-9805a7d406ed" />
+
+10-<img width="1392" height="277" alt="image" src="https://github.com/user-attachments/assets/f02395eb-dcd2-480f-afaa-49b09c8f0067" />
+11-<img width="1687" height="417" alt="image" src="https://github.com/user-attachments/assets/1a6773cf-b630-4979-9c50-c03805a9412e" />
+<img width="1527" height="650" alt="image" src="https://github.com/user-attachments/assets/81abe51c-5268-466a-90e8-2d5fa255742e" />
+
 
 
 
